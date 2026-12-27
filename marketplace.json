@@ -6,11 +6,11 @@
     {
       "id": "com.alir.plugin.cloud_pan",
       "name": "多网盘下载与外部源播放",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "Biu Modular",
       "category": "playback",
       "icon": "cloud",
-      "sizeBytes": 191465,
+      "sizeBytes": 192758,
       "file": "cloud-pan.alirplugin",
       "tags": ["五盘合一", "秒播预取", "多线程下载", "充电外部源"],
       "description": "支持百度、夸克、UC、阿里云盘、迅雷多账号管理与分享秒播，支持云端转码流/原画直链热切、双解复用 3x 高倍速预取、递归文件夹下载、Aria2 推送及视频外部源自动匹配。"
@@ -30,11 +30,11 @@
     {
       "id": "alir.ext.ai-summary",
       "name": "AI 视频总结与对话",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "Biu Modular",
       "category": "ai_efficiency",
       "icon": "ai",
-      "sizeBytes": 19523,
+      "sizeBytes": 19662,
       "file": "ai-summary.alirplugin",
       "tags": ["AI 总结", "时间戳章节", "多轮问答", "OpenAI 兼容"],
       "description": "自动提取当前视频的字幕、简介与弹幕，调用任意 OpenAI 兼容 API（DeepSeek / OpenAI / Gemini / 通义千问 / Ollama）生成带可点击时间戳的章节总结并支持多轮追问。"
@@ -42,11 +42,11 @@
     {
       "id": "alir.ext.video-notes",
       "name": "视频时间戳笔记",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Biu Modular",
       "category": "ai_efficiency",
       "icon": "note",
-      "sizeBytes": 7106,
+      "sizeBytes": 7212,
       "file": "video-notes.alirplugin",
       "tags": ["时间戳书签", "秒跳回放", "全局笔记库", "Markdown 导出"],
       "description": "边看视频边记录带时间戳的灵感与重点：一键抓取当前播放进度、记笔记自动暂停、点击时间点秒跳回放，并提供跨视频全局笔记库与 Markdown 导出。"
@@ -54,11 +54,11 @@
     {
       "id": "alir.ext.danmaku-insights",
       "name": "弹幕高能热力图 & 词云洞察",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Biu Modular",
       "category": "danmaku_fun",
       "icon": "flame",
-      "sizeBytes": 7505,
+      "sizeBytes": 7608,
       "file": "danmaku-insights.alirplugin",
       "tags": ["高能曲线", "空降名场面", "热梗词云", "氛围分析"],
       "description": "实时分析当前视频弹幕密度：绘制可点击跳转的高能热力图、提取 Top 5 高能空降时刻、生成高频梗词云与情绪氛围分布，一键空降名场面。"
@@ -66,11 +66,11 @@
     {
       "id": "alir.ext.progress-pet",
       "name": "进度条小宠物工坊",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "Biu Modular",
       "category": "danmaku_fun",
       "icon": "pet",
-      "sizeBytes": 9186,
+      "sizeBytes": 9305,
       "file": "progress-pet.alirplugin",
       "tags": ["进度条萌宠", "GIF / Emoji", "像素手绘", "动态尾迹"],
       "description": "在视频进度条上放置一只实时跟随奔跑的小宠物：内置 6 款动效萌宠、支持导入本地 GIF/WebP/PNG 动图、自定义 Emoji 及 12×12 像素画板手绘。"
@@ -78,11 +78,11 @@
     {
       "id": "alir.theme.studio",
       "name": "主题工坊",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Biu Modular",
       "category": "appearance",
       "icon": "palette",
-      "sizeBytes": 13374,
+      "sizeBytes": 13502,
       "file": "theme-studio.alirplugin",
       "tags": ["精选主题", "液态玻璃调参", "自定义壁纸", "字体导入"],
       "description": "一体化换肤与液态玻璃定制扩展：内置多套精选风格一键切换，支持可视化自定义配色、圆角边框、液态玻璃光学参数、本地壁纸与自定义字体导入。"
