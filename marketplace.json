@@ -30,11 +30,11 @@
     {
       "id": "alir.ext.ai-summary",
       "name": "AI 视频总结与对话",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "Biu Modular",
       "category": "ai_efficiency",
       "icon": "ai",
-      "sizeBytes": 18295,
+      "sizeBytes": 19523,
       "file": "ai-summary.alirplugin",
       "tags": ["AI 总结", "时间戳章节", "多轮问答", "OpenAI 兼容"],
       "description": "自动提取当前视频的字幕、简介与弹幕，调用任意 OpenAI 兼容 API（DeepSeek / OpenAI / Gemini / 通义千问 / Ollama）生成带可点击时间戳的章节总结并支持多轮追问。"
@@ -66,11 +66,11 @@
     {
       "id": "alir.ext.progress-pet",
       "name": "进度条小宠物工坊",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Biu Modular",
       "category": "danmaku_fun",
       "icon": "pet",
-      "sizeBytes": 9160,
+      "sizeBytes": 9186,
       "file": "progress-pet.alirplugin",
       "tags": ["进度条萌宠", "GIF / Emoji", "像素手绘", "动态尾迹"],
       "description": "在视频进度条上放置一只实时跟随奔跑的小宠物：内置 6 款动效萌宠、支持导入本地 GIF/WebP/PNG 动图、自定义 Emoji 及 12×12 像素画板手绘。"
