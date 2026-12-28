@@ -174,11 +174,11 @@
     {
       "id": "alir.ext.ambient-mode",
       "name": "视频氛围灯",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "alir",
       "category": "appearance",
       "icon": "sparkles",
-      "sizeBytes": 997,
+      "sizeBytes": 1053,
       "file": "ambient-mode.alirplugin",
       "tags": ["背景倒影", "横竖屏兼容", "GPU零拷贝", "零JS开销"],
       "description": "在视频播放时实时采集视频画面作为背景倒影氛围光（GPU 零拷贝纹理模糊渲染，兼容竖屏与横屏/全屏黑边区域），支持调节透明度、模糊度、饱和度与暗角遮罩。"
