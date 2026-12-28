@@ -170,6 +170,18 @@
       "file": "theme-studio.alirplugin",
       "tags": ["精选主题", "液态玻璃调参", "自定义壁纸", "字体导入"],
       "description": "一体化换肤与液态玻璃定制扩展：内置多套精选风格一键切换，支持可视化自定义配色、圆角边框、液态玻璃光学参数、本地壁纸与自定义字体导入。"
+    },
+    {
+      "id": "alir.ext.ambient-mode",
+      "name": "视频氛围灯",
+      "version": "1.0.0",
+      "author": "alir",
+      "category": "appearance",
+      "icon": "sparkles",
+      "sizeBytes": 997,
+      "file": "ambient-mode.alirplugin",
+      "tags": ["背景倒影", "横竖屏兼容", "GPU零拷贝", "零JS开销"],
+      "description": "在视频播放时实时采集视频画面作为背景倒影氛围光（GPU 零拷贝纹理模糊渲染，兼容竖屏与横屏/全屏黑边区域），支持调节透明度、模糊度、饱和度与暗角遮罩。"
     }
   ]
 }
