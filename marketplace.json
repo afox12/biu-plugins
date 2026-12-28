@@ -18,14 +18,26 @@
     {
       "id": "com.alir.plugin.hq_playback",
       "name": "高画质与高音质解析",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "Biu Modular",
       "category": "playback",
       "icon": "sparkles",
-      "sizeBytes": 96925,
+      "sizeBytes": 96516,
       "file": "hq-playback.alirplugin",
-      "tags": ["4K / HDR", "Hi-Res 无损", "杜比音轨", "帧级无缝换流"],
-      "description": "运行时视频取流增强扩展：支持普通投稿 gRPC PlayView 直连与远端解析、番剧影视远端解析，以及 Hi-Res 无损与杜比全景声音轨合并。"
+      "tags": ["远端解析", "4K / HDR", "Hi-Res 无损", "杜比音轨"],
+      "description": "远端解析服务版视频取流增强扩展：支持普通投稿远端 bzview2 解析、番剧影视远端 bzview3 解析、Hi-Res 无损与杜比全景声音轨合并，以及次数查询与投币重置。"
+    },
+    {
+      "id": "com.alir.plugin.trial_playback",
+      "name": "试看",
+      "version": "1.0.0",
+      "author": "Biu Modular",
+      "category": "playback",
+      "icon": "play",
+      "sizeBytes": 91805,
+      "file": "trial-playback.alirplugin",
+      "tags": ["gRPC 直连", "试看增强", "iOS 短信登录", "HDR / 杜比"],
+      "description": "通过 gRPC PlayView 直连 (grpc.biliapi.net) 解析普通投稿高画质与高音质试看流，支持 iOS 短信登录获取 access_key、优先 SDR 与自定义请求头。"
     },
     {
       "id": "alir.ext.sponsor-block",
