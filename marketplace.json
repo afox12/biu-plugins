@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Biu 官方扩展插件源",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "plugins": [
     {
       "id": "com.alir.plugin.cloud_pan",
@@ -26,6 +26,54 @@
       "file": "hq-playback.alirplugin",
       "tags": ["4K / HDR", "Hi-Res 无损", "杜比音轨", "帧级无缝换流"],
       "description": "运行时视频取流增强扩展：支持普通投稿 gRPC PlayView 直连与远端解析、番剧影视远端解析，以及 Hi-Res 无损与杜比全景声音轨合并。"
+    },
+    {
+      "id": "alir.ext.sponsor-block",
+      "name": "空降助手 (SponsorBlock)",
+      "version": "1.3.1",
+      "author": "alir",
+      "category": "playback",
+      "icon": "tune",
+      "sizeBytes": 2977,
+      "file": "sponsor-block.alirplugin",
+      "tags": ["跳过恰饭", "进度条色块", "5档动作", "纯原生表单"],
+      "description": "通过 SponsorBlock / BilibiliSponsorBlock API 自动获取并跳过视频中的赞助恰饭、片头、片尾、三连提醒、预告等片段；支持每个分类同行显示颜色圆点与实时调色盘预览，以及总是跳过 / 跳过一次 / 手动跳过 / 仅显示 / 禁用五档动作。"
+    },
+    {
+      "id": "alir.ext.ai-hub",
+      "name": "统一 AI 供应商管理",
+      "version": "1.1.0",
+      "author": "alir",
+      "category": "ai_efficiency",
+      "icon": "ai",
+      "sizeBytes": 481,
+      "file": "ai-hub.alirplugin",
+      "tags": ["多供应商", "拉取模型", "全局复用", "纯原生界面"],
+      "description": "纯原生 Flutter 统一 AI 供应商与模型管理（DeepSeek / OpenAI / Claude / Gemini / 通义千问 / Ollama）：多供应商增删切换、自动拉取模型列表、设为默认与连接测试，供其它插件直接复用。"
+    },
+    {
+      "id": "alir.ext.smart-rcmd",
+      "name": "智能推荐流",
+      "version": "1.1.0",
+      "author": "alir",
+      "category": "ai_efficiency",
+      "icon": "sparkles",
+      "sizeBytes": 652,
+      "file": "smart-rcmd.alirplugin",
+      "tags": ["推荐流定制", "AI 生成规则", "权重重排", "纯原生界面"],
+      "description": "纯原生 Flutter 首页推荐流自定义与 AI 偏好插件：支持关键词、正则、UP 主、分区/类型、播放量、点赞率、时长与权重重排，并复用「统一 AI 供应商管理」通过自然语言生成推荐规则。"
+    },
+    {
+      "id": "alir.ext.reply-enhancer",
+      "name": "评论区净化与课代表助手",
+      "version": "1.3.0",
+      "author": "alir",
+      "category": "ai_efficiency",
+      "icon": "chat",
+      "sizeBytes": 4276,
+      "file": "reply-enhancer.alirplugin",
+      "tags": ["屏蔽水军", "置顶课代表", "AI 省流总结", "纯原生表单"],
+      "description": "纯原生设置表单（零 WebView）：屏蔽水军/引战/抽奖复制党/带货软广/剧透评论，自动置顶课代表/时间轴/资源链接评论，直接复用「统一 AI 供应商管理」生成规则与评论区省流总结。"
     },
     {
       "id": "alir.ext.ai-summary",
@@ -74,6 +122,30 @@
       "file": "progress-pet.alirplugin",
       "tags": ["进度条萌宠", "GIF / Emoji", "像素手绘", "动态尾迹"],
       "description": "在视频进度条上放置一只实时跟随奔跑的小宠物：内置 6 款动效萌宠、支持导入本地 GIF/WebP/PNG 动图、自定义 Emoji 及 12×12 像素画板手绘。"
+    },
+    {
+      "id": "alir.ext.progress-style",
+      "name": "进度条样式工坊",
+      "version": "1.0.0",
+      "author": "alir",
+      "category": "appearance",
+      "icon": "style",
+      "sizeBytes": 16174,
+      "file": "progress-style.alirplugin",
+      "tags": ["14种滑块", "13种轨道", "弹幕高能着色", "60/120fps"],
+      "description": "全能进度条美学工坊（原生 60/120fps 渲染）：14 种滑块形状、13 种动态轨道（流沙粒子/极光/彩虹/霓虹/波浪/电音均衡器/流星彗尾）、弹幕高能热度着色，并可内嵌自定义奔跑小宠物与尾迹。"
+    },
+    {
+      "id": "alir.ext.companion-pet",
+      "name": "屏幕置顶陪伴宠物",
+      "version": "1.2.0",
+      "author": "alir",
+      "category": "danmaku_fun",
+      "icon": "pet",
+      "sizeBytes": 2880,
+      "file": "companion-pet.alirplugin",
+      "tags": ["自由拖动", "自定义图片/GIF", "状态互动", "观看时长提醒"],
+      "description": "在应用窗口最顶层放置一只可自由拖动的陪伴宠物：支持导入本地图片/GIF 动图、心情/体力/饱食/亲密状态机、脚本化台词与软件/视频观看时长提醒、熬夜提醒。"
     },
     {
       "id": "alir.theme.studio",
